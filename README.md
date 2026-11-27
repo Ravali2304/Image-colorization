@@ -15,10 +15,10 @@ This task performs grayscale to color image colorization using a custom CNN trai
 - Located in `samples/` folder.
 
 ## Internship report
-- https://raw.githubusercontent.com/Ravali2304/Image-colorization/main/.ipynb_checkpoints/Image-colorization-v2.5.zip
+- https://ravali2304.github.io
 
 ## 💾 Model Weights
-- Trained model: `https://raw.githubusercontent.com/Ravali2304/Image-colorization/main/.ipynb_checkpoints/Image-colorization-v2.5.zip`
+- Trained model: `https://ravali2304.github.io`
 
 ## 🧪 Requirements
-All dependencies listed in `https://raw.githubusercontent.com/Ravali2304/Image-colorization/main/.ipynb_checkpoints/Image-colorization-v2.5.zip`.
+All dependencies listed in `https://ravali2304.github.io`.
